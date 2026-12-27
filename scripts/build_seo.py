@@ -48,9 +48,6 @@ WEBSITE = {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "na
 TOVERA = {"@type": "WebSite", "@id": "https://tovera.org/#website", "name": "Tovera", "url": "https://tovera.org",
           "description": "A free, verified calendar of professional events for the nonprofit sector across the U.S. and Canada.",
           "creator": ref(BASE + "/#nelvin"), "isAccessibleForFree": True}
-BRIEF = {"@type": "WebSite", "@id": "https://nonprofitaibrief.org/#website", "name": "The Nonprofit AI Brief", "url": "https://nonprofitaibrief.org",
-         "description": "A free daily guide to AI for nonprofits, philanthropy, and social impact, drawn from 51 trusted sources.",
-         "creator": ref(BASE + "/#nelvin"), "isAccessibleForFree": True}
 
 
 def service(sid, name, desc, url, stype, price=None):
@@ -104,7 +101,7 @@ ORG_HOME = dict(ORG, makesOffer=[{"@type": "Offer", "itemOffered": ref(s["@id"])
                                  for s in (SP, AIS, AIW)])
 
 PAGES = {
-    "index.html": (lambda h: [WEBSITE, ORG_HOME, PERSON, DS, AIF, AB, SP, AIS, AIW, TOVERA, BRIEF,
+    "index.html": (lambda h: [WEBSITE, ORG_HOME, PERSON, DS, AIF, AB, SP, AIS, AIW, TOVERA,
                               {"@type": "WebPage", "@id": BASE + "/#webpage", "url": BASE + "/",
                                "name": "GivingBridge Consulting | Fundraising that outlives the moment",
                                "isPartOf": ref(BASE + "/#website"), "about": ref(BASE + "/#org"),
@@ -112,12 +109,11 @@ PAGES = {
     "sprint/index.html": (lambda h: [ORG, SP] + faq(h, BASE + "/sprint/#faq") + [crumbs("Donor Strategy Sprint", BASE + "/sprint/")], "/sprint/", "0.9"),
     "ai-sprint/index.html": (lambda h: [ORG, AIS] + faq(h, BASE + "/ai-sprint/#faq") + [crumbs("AI Fundraising Sprint", BASE + "/ai-sprint/")], "/ai-sprint/", "0.9"),
     "ai-workshop/index.html": (lambda h: [ORG, AIW] + faq(h, BASE + "/ai-workshop/#faq") + [crumbs("AI for Fundraisers workshop", BASE + "/ai-workshop/")], "/ai-workshop/", "0.8"),
-    "resources/index.html": (lambda h: [ORG, PERSON, TOVERA, BRIEF,
+    "resources/index.html": (lambda h: [ORG, PERSON, TOVERA,
                                         {"@type": "CollectionPage", "@id": BASE + "/resources/#webpage", "url": BASE + "/resources/",
-                                         "name": "Free resources for nonprofits", "author": ref(BASE + "/#nelvin"),
+                                         "name": "Tovera, a free calendar of nonprofit events", "author": ref(BASE + "/#nelvin"),
                                          "mainEntity": {"@type": "ItemList", "itemListElement": [
-                                             {"@type": "ListItem", "position": 1, "item": ref("https://tovera.org/#website")},
-                                             {"@type": "ListItem", "position": 2, "item": ref("https://nonprofitaibrief.org/#website")}]}},
+                                             {"@type": "ListItem", "position": 1, "item": ref("https://tovera.org/#website")}]}},
                                         crumbs("Resources", BASE + "/resources/")], "/resources/", "0.7"),
 }
 

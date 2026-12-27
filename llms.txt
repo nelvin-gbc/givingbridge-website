@@ -24,9 +24,8 @@ Legal entity: Giving Bridge Consulting LLC (New York). All fixed-price offers ar
 ## About Nelvin Johnson
 Founder of GivingBridge Consulting. He moved from the for-profit world into nonprofit fundraising and has spent six years in the field, most of it as a major gifts fundraiser at organizations with budgets from $700,000 to $450 million. He holds an M.S. in Nonprofit Management, and he has spent two years building with AI. His approach is relational and intentional, and clients work with him directly.
 
-## Free resources by Nelvin Johnson
+## Free resource by Nelvin Johnson
 - [Tovera](https://tovera.org): a free, verified calendar of nonprofit-sector events (conferences, webinars, workshops, networking, courses) across the U.S. and Canada, with 500+ upcoming events from 160+ sources and a weekly email. No paid placement.
-- [The Nonprofit AI Brief](https://nonprofitaibrief.org): a free daily guide to AI for nonprofits, philanthropy, and social impact. It reads 51 trusted sources every morning and sends a weekly email on Fridays. Its free [Nonprofit AI Playbook](https://nonprofitaibrief.org/playbook) includes an AI policy template, a board deck, 35 prompts, and a 30-60-90 day adoption roadmap.
 - More detail: https://givingbridgeconsulting.com/resources/
 
 ## Common questions

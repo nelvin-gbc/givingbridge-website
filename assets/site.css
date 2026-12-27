@@ -360,24 +360,20 @@ figure{margin:0}
   .q .row{grid-template-columns:1fr}
 }
 
-/* ---------- sector resources (Tovera, Nonprofit AI Brief) ---------- */
+/* ---------- sector resource (Tovera) ---------- */
 .res-list{border-top:1.5px solid var(--ink); margin-top:8px}
 .res{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:48px; padding:40px 0 44px; border-bottom:1px solid var(--rule-soft); align-items:start}
 .res-brand{display:flex; align-items:center; gap:12px; margin-bottom:18px}
 .res-brand img, .res-brand svg{width:40px; height:40px; flex:none; border-radius:9px}
 .res-brand .nm{font-size:1.5rem; line-height:1.1; letter-spacing:-.01em}
 .res-tovera .nm{font-family:"Syne", var(--serif); font-weight:700; color:#1A1A2E}
-.res-brief .nm{font-family:"Space Grotesk", var(--serif); font-weight:700; color:#17120F}
 .res-line{font-size:1.28rem; line-height:1.35; color:var(--ink); margin:0 0 14px; max-width:24em}
 .res-line mark{background:none; padding:0 .05em}
 .res-tovera .res-line mark{color:#5546E0; background:linear-gradient(transparent 62%, rgba(217,236,92,.7) 62%)}
-.res-brief .res-line mark{color:#C1442C}
 .res .scope{margin-top:20px}
 .res-actions{display:flex; gap:20px; align-items:center; flex-wrap:wrap; margin-top:22px}
 .btn-tovera{background:#5546E0; border-color:#5546E0; color:#fff}
 .btn-tovera:hover{background:#3F31C4; border-color:#3F31C4}
-.btn-brief{background:#C1442C; border-color:#C1442C; color:#fff}
-.btn-brief:hover{background:#A3361F; border-color:#A3361F}
 .shot{margin:0; border:1px solid var(--rule-soft); background:#fff; box-shadow:0 1px 0 var(--rule-soft)}
 .shot .bar{display:flex; gap:6px; align-items:center; padding:8px 10px; border-bottom:1px solid var(--rule-soft); font:400 11.5px/1 var(--mono); color:var(--muted)}
 .shot .bar i{width:8px; height:8px; border-radius:50%; background:var(--paper-2); display:block}

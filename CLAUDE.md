@@ -18,8 +18,8 @@ Source of truth for givingbridgeconsulting.com. Originally built in Claude Cowor
   - `sprint/`: $1,500 / 3-week Donor Strategy Sprint. CTA is a scoping call; invoiced after.
   - `ai-sprint/`: $1,800 / 3-week AI Fundraising Sprint (workflow audit, prompt library in their voice, AI policy covering donor data, team training). Email-first CTA.
   - `ai-workshop/`: $1,000 / 90-minute AI for Fundraisers workshop (live, virtual; also pitched to associations and AFP chapters). Email-first CTA.
-  - `resources/`: detailed, branded write-ups of Tovera (tovera.org) and The Nonprofit AI Brief (nonprofitaibrief.org). Credit line is Nelvin's name; public figures only; those sites do not link back. Not on the homepage; it lives only on /resources/, which the nav links to through a Resources dropdown.
-- `assets/`: `nelvin.jpg` (headshot, 1000px), `favicon.svg`, `apple-touch-icon.png` (180), `og-image.jpg` (1200×630 link preview), `site.css`, `resources/` (screenshots and logo crops of Tovera and the Brief).
+  - `resources/`: detailed, branded write-up of Tovera (tovera.org). Credit line is Nelvin's name; public figures only; Tovera does not link back. The nav has a plain "Resources" link (no dropdown, since there is only one resource).
+- `assets/`: `nelvin.jpg` (headshot, 1000px), `favicon.svg`, `apple-touch-icon.png` (180), `og-image.jpg` (1200×630 link preview), `site.css`, `resources/` (Tovera screenshot and logo crop).
 - `concepts/` is gitignored: local design explorations (four concepts, the brand board, logo source files in `concepts/brand/`). Never deploy it.
 
 ## Brand
@@ -38,14 +38,14 @@ Source of truth for givingbridgeconsulting.com. Originally built in Claude Cowor
 - Services menu (two groups): **AI for Fundraising**: AI Fundraising Sprint $1,800 and the team workshop $1,000. **Fundraising**: Donor Strategy Sprint $1,500 and Associate Board Development (scoped).
 - Retired: the Fundraising Health Check ($79), removed 2026-11; `/health-check/*` 301-redirects to `/sprint/`. Fractional Development is also retired (a FAQ says it isn't offered right now). Don't reintroduce either without asking.
 - Guarantee: both sprints. If the Week 2 drafts aren't on track, the full fee is refunded and the client keeps what was delivered. The workshop has no guarantee. (The $79-credit offer ended with the Health Check.)
-- The paid AI offers are the done-with-you version of the free Nonprofit AI Playbook (nonprofitaibrief.org/playbook).
+- Retired 2026-12: The Nonprofit AI Brief and its free AI Playbook (project disabled). All mentions were removed from the site; don't link to nonprofitaibrief.org.
 - Contact: email first, with the free 15-minute call offered alongside it everywhere (Nelvin doesn't want calls to feel inaccessible).
 - Under consideration (plan only, nothing built): repackaging AI as a 4-week cohort class. See the chat plan from 2026-11-06.
 
 ## Search, AI visibility and security
 - `robots.txt` allows all crawlers, including AI ones (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, …), and blocks the questionnaire, thanks and `_internal` pages. `sitemap.xml` lists the 4 public pages (update `lastmod` when pages change). `llms.txt` is a plain-language summary for AI assistants; keep services, prices and facts in sync with the pages.
 - **Regenerate with `python3 scripts/build_seo.py`** after changing services, prices, pages or FAQ text: it rewrites every page's JSON-LD and `sitemap.xml`. New public pages must be added to its `PAGES` map. `llms.txt` is maintained by hand.
-- Every public page has JSON-LD (`@graph`): Organization/ProfessionalService, Person (Nelvin), Service + Offer (with prices), WebSite entries for Tovera and the Brief, FAQPage (generated from the visible `<details>` FAQs; regenerate if the FAQ text changes), and BreadcrumbList on subpages. Only state facts that are visible on the site.
+- Every public page has JSON-LD (`@graph`): Organization/ProfessionalService, Person (Nelvin), Service + Offer (with prices), a WebSite entry for Tovera, FAQPage (generated from the visible `<details>` FAQs; regenerate if the FAQ text changes), and BreadcrumbList on subpages. Only state facts that are visible on the site.
 - `netlify.toml` sets a CSP allowing only self, Google Fonts and the HubSpot form (js-na2.hsforms.net, forms-na2.hsforms.com), plus HSTS, X-Frame-Options DENY, Permissions-Policy, COOP and nosniff. **If you add a third-party script, embed or font, add its domain to the CSP** or it will be blocked. Test CSP changes with a draft deploy (`netlify deploy --dir .`) before pushing.
 - `/.well-known/security.txt` lists the security contact (expires 2027-10-25; renew it).
 - No database or user accounts, so database row-level security (RLS) doesn't apply to this site.
